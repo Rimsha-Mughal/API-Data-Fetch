@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Product Catalog</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+<h1>Product Catalog</h1>
+
+<div class="controls">
+  <div class="search-container">
+    <input type="text" id="searchInput" placeholder="Search products... (A-Z)" />
+  </div>
+  <div class="filter-container">
+    <select id="categoryFilter">
+      <option value="all">All Categories</option>
+    </select>
+  </div>
+</div>
+
+<div class="sort-buttons">
+  <button id="sortAZ">Sort A-Z</button>
+  <button id="sortZA">Sort Z-A</button>
+</div>
+
+<div class="cards-container" id="productsContainer">
+  <!-- Product cards will appear here -->
+</div>
+
+<script src="./index.js"></script>
+
+</body>
+</html>
